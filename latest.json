@@ -1,15 +1,15 @@
 {
- "tag_name": "v5.3.5",
- "body": "- Jellyfin series get the details page too, with seasons and Play for the next episode.\n- Details show faster (asked for before the links, kept once loaded); more like this loads on its own.\n- Links come faster: both ways of asking the server run at once and the quicker one wins.\n- Version cards show everything: full name, every audio track, all languages and the full description.\n\nPhone: Mkvplex-Play-\u2026-arm64-v8a.apk \u00b7 TV: Mkvplex-TV-\u2026-universal.apk\n",
- "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.3.5",
+ "tag_name": "v5.3.6",
+ "body": "- Deleting several videos deletes all of them (Android asks once for all).\n- Settings > Library > Delete without Android asking: allow All files access once, and deleting no longer shows Android's prompt.\n- Jellyfin details: people without a photo show the icon in the middle of the circle.\n\nPhone: Mkvplex-Play-\u2026-arm64-v8a.apk \u00b7 TV: Mkvplex-TV-\u2026-universal.apk\n",
+ "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.3.6",
  "assets": [
   {
-   "name": "Mkvplex-Play-v5.3.5-arm64-v8a.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.3.5/Mkvplex-Play-v5.3.5-arm64-v8a.apk"
+   "name": "Mkvplex-Play-v5.3.6-arm64-v8a.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.3.6/Mkvplex-Play-v5.3.6-arm64-v8a.apk"
   },
   {
-   "name": "Mkvplex-TV-v5.3.5-universal.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.3.5/Mkvplex-TV-v5.3.5-universal.apk"
+   "name": "Mkvplex-TV-v5.3.6-universal.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.3.6/Mkvplex-TV-v5.3.6-universal.apk"
   }
  ]
 }
