@@ -1,15 +1,23 @@
 {
- "tag_name": "v5.5.3",
- "body": "- Fixed the app closing when you leave the player while a stream is still loading with Parallel connections on.\n- Long-press speed: choose 2x or 4x in Settings > Gestures, right under \"Long-press for fast playback\".\n\nPhone: Mkvplex-Play-\u2026-arm64-v8a.apk \u00b7 TV: Mkvplex-TV-\u2026-universal.apk\n",
- "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.5.3",
+ "tag_name": "v5.6.0",
+ "body": "- Plex: sign in with your Plex email or username and password (and the two-step code if you use one), optionally straight to a server address and port. Signing in through the browser now checks as soon as you come back to the app, and says so if plex.tv can't be reached.\n- Jellyfin: tap anyone in Cast or Crew to see their movies and series on your server, and open one.\n- Jellyfin details: a shorter picture at the top (the poster shows when there's no backdrop, so no big empty black block), the logo and text no longer run under the clock when you scroll, and the server switch now shows only on the server's home, so it no longer covers Play or the text.\n- Home banner: shows the title and poster when the logo or backdrop doesn't load.\n- Fixed the app freezing and closing when a server's subtitles are slow or broken (Polyfin): subtitles and extra audio now load in the background.\n- Parallel connections are off by default again (Settings > Network).\n- Smoother screen changes: the old screen fades out before the new one comes in.\n- Everything is called CineXDR now, including the APK files (CineXDR-Play-\u2026, CineXDR-TV-\u2026).\n\nPhone: CineXDR-Play-\u2026-arm64-v8a.apk \u00b7 TV: CineXDR-TV-\u2026-universal.apk\n",
+ "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.6.0",
  "assets": [
   {
-   "name": "Mkvplex-Play-v5.5.3-arm64-v8a.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.5.3/Mkvplex-Play-v5.5.3-arm64-v8a.apk"
+   "name": "CineXDR-Play-v5.6.0-arm64-v8a.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.6.0/CineXDR-Play-v5.6.0-arm64-v8a.apk"
   },
   {
-   "name": "Mkvplex-TV-v5.5.3-universal.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.5.3/Mkvplex-TV-v5.5.3-universal.apk"
+   "name": "CineXDR-TV-v5.6.0-universal.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.6.0/CineXDR-TV-v5.6.0-universal.apk"
+  },
+  {
+   "name": "Mkvplex-Play-v5.6.0-arm64-v8a.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.6.0/Mkvplex-Play-v5.6.0-arm64-v8a.apk"
+  },
+  {
+   "name": "Mkvplex-TV-v5.6.0-universal.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.6.0/Mkvplex-TV-v5.6.0-universal.apk"
   }
  ]
 }
