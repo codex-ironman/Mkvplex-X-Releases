@@ -1,15 +1,15 @@
 {
- "tag_name": "v5.5.0",
- "body": "- New name: the app is now CineXDR (TV app: CineXDR TV). Your settings, history and downloads stay as they were.\n- Streaming: Parallel connections are on by default (4). A chunk that lags (for example on the slower network with Net-Merge) is fetched again on a new connection, so one slow network can't hold the video back.\n- Browser: New tab and Tabs (switch, close), Translate page (Hindi and 10 more languages, then Show original), and a tidier \u22ee menu with every icon and switch lined up.\n- Volume stays at most 100%. To go up to 200%, turn on Settings > Player > Volume boost.\n- The Nits panel is gone.\n- Smoother player: the controls no longer redraw every time the clock, network speed or dropped-frame count changes.\n- New downloads and screenshots go to Downloads/CineXDR and Pictures/CineXDR.\n\nPhone: Mkvplex-Play-\u2026-arm64-v8a.apk \u00b7 TV: Mkvplex-TV-\u2026-universal.apk\n",
- "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.5.0",
+ "tag_name": "v5.5.1",
+ "body": "- Jellyfin (Polyfin and other link servers): series episodes show their full list of links again, instead of playing one link straight away. When one way of asking the server brings back only a single link, CineXDR waits for the other way (up to 60 s) and keeps the longer list.\n\nPhone: Mkvplex-Play-\u2026-arm64-v8a.apk \u00b7 TV: Mkvplex-TV-\u2026-universal.apk\n",
+ "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.5.1",
  "assets": [
   {
-   "name": "Mkvplex-Play-v5.5.0-arm64-v8a.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.5.0/Mkvplex-Play-v5.5.0-arm64-v8a.apk"
+   "name": "Mkvplex-Play-v5.5.1-arm64-v8a.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.5.1/Mkvplex-Play-v5.5.1-arm64-v8a.apk"
   },
   {
-   "name": "Mkvplex-TV-v5.5.0-universal.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.5.0/Mkvplex-TV-v5.5.0-universal.apk"
+   "name": "Mkvplex-TV-v5.5.1-universal.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.5.1/Mkvplex-TV-v5.5.1-universal.apk"
   }
  ]
 }
