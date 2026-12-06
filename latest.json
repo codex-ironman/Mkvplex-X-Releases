@@ -1,15 +1,15 @@
 {
- "tag_name": "v5.5.1",
- "body": "- Jellyfin (Polyfin and other link servers): series episodes show their full list of links again, instead of playing one link straight away. When one way of asking the server brings back only a single link, CineXDR waits for the other way (up to 60 s) and keeps the longer list.\n\nPhone: Mkvplex-Play-\u2026-arm64-v8a.apk \u00b7 TV: Mkvplex-TV-\u2026-universal.apk\n",
- "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.5.1",
+ "tag_name": "v5.5.2",
+ "body": "- VR 360\u00b0 / 180\u00b0: fixed the app freezing and closing (\"not responding\") while looking around with head tracking on the mpv engine. Head movement now reaches the player in the background, so the screen and buttons stay responsive.\n\nPhone: Mkvplex-Play-\u2026-arm64-v8a.apk \u00b7 TV: Mkvplex-TV-\u2026-universal.apk\n",
+ "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.5.2",
  "assets": [
   {
-   "name": "Mkvplex-Play-v5.5.1-arm64-v8a.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.5.1/Mkvplex-Play-v5.5.1-arm64-v8a.apk"
+   "name": "Mkvplex-Play-v5.5.2-arm64-v8a.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.5.2/Mkvplex-Play-v5.5.2-arm64-v8a.apk"
   },
   {
-   "name": "Mkvplex-TV-v5.5.1-universal.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.5.1/Mkvplex-TV-v5.5.1-universal.apk"
+   "name": "Mkvplex-TV-v5.5.2-universal.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.5.2/Mkvplex-TV-v5.5.2-universal.apk"
   }
  ]
 }
