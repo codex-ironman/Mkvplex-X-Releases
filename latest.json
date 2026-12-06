@@ -1,15 +1,15 @@
 {
- "tag_name": "v5.3.6",
- "body": "- Deleting several videos deletes all of them (Android asks once for all).\n- Settings > Library > Delete without Android asking: allow All files access once, and deleting no longer shows Android's prompt.\n- Jellyfin details: people without a photo show the icon in the middle of the circle.\n\nPhone: Mkvplex-Play-\u2026-arm64-v8a.apk \u00b7 TV: Mkvplex-TV-\u2026-universal.apk\n",
- "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.3.6",
+ "tag_name": "v5.4.0",
+ "body": "- VR in the player (VR chip): VR glasses for any video, 3D side-by-side and top-bottom films, 360\u00b0 and 180\u00b0 3D videos with head tracking (gyro), drag to look around, Recenter, picture size and field of view. Subtitles show in both eyes.\n- Browser downloads: Mkvplex's own download manager. Files download in 6 parts at once (Settings > Network: 1\u20138), pause and resume, keep going in the background with a notification, and save to Downloads/Mkvplex. Browser menu \u22ee > Downloads shows them all.\n- Settings > Network: \"Downloads only on Wi-Fi\".\n- Nits: no more made-up numbers. Files without brightness data show \"\u2014\" instead of 1000/200 or 10000 nits, and a phone that doesn't report its peak shows \"Not reported\" instead of 500 nits. Android 14+ shows the screen's current HDR boost.\n\nPhone: Mkvplex-Play-\u2026-arm64-v8a.apk \u00b7 TV: Mkvplex-TV-\u2026-universal.apk\n",
+ "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.4.0",
  "assets": [
   {
-   "name": "Mkvplex-Play-v5.3.6-arm64-v8a.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.3.6/Mkvplex-Play-v5.3.6-arm64-v8a.apk"
+   "name": "Mkvplex-Play-v5.4.0-arm64-v8a.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.4.0/Mkvplex-Play-v5.4.0-arm64-v8a.apk"
   },
   {
-   "name": "Mkvplex-TV-v5.3.6-universal.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.3.6/Mkvplex-TV-v5.3.6-universal.apk"
+   "name": "Mkvplex-TV-v5.4.0-universal.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.4.0/Mkvplex-TV-v5.4.0-universal.apk"
   }
  ]
 }
