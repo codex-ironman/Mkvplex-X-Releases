@@ -1,23 +1,23 @@
 {
- "tag_name": "v5.7.1",
- "body": "- Video now has a proper media card in the control center and on the lock screen: the picture, the title, a moving progress bar you can drag, play / pause and back / forward 10 seconds. It shows while a video plays and also when it keeps playing in the background.\n- Music card: a Shuffle button next to the controls, in step with the shuffle in the app.\n- Delete: deleting several videos at once now deletes all of them, and only says \"Deleted\" for the ones that are really gone. If some can't be deleted it tells you how many and why goes to the log (Settings > Library > Send log).\n- Settings > Library: Delete without asking now also works on the Play build, through \"Media management apps\".\n\nPhone: CineXDR-Play-\u2026-arm64-v8a.apk \u00b7 TV: CineXDR-TV-\u2026-universal.apk\n",
- "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.7.1",
+ "tag_name": "v5.7.2",
+ "body": "- New seek bar in the player: split into pieces at each chapter, a little thicker, with a white handle.\n- While you drag it, a bubble above your finger shows the time and the chapter name, and for videos on your phone a small picture of that moment.\n\nPhone: CineXDR-Play-\u2026-arm64-v8a.apk \u00b7 TV: CineXDR-TV-\u2026-universal.apk\n",
+ "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.7.2",
  "assets": [
   {
-   "name": "CineXDR-Play-v5.7.1-arm64-v8a.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.7.1/CineXDR-Play-v5.7.1-arm64-v8a.apk"
+   "name": "CineXDR-Play-v5.7.2-arm64-v8a.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.7.2/CineXDR-Play-v5.7.2-arm64-v8a.apk"
   },
   {
-   "name": "CineXDR-TV-v5.7.1-universal.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.7.1/CineXDR-TV-v5.7.1-universal.apk"
+   "name": "CineXDR-TV-v5.7.2-universal.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.7.2/CineXDR-TV-v5.7.2-universal.apk"
   },
   {
-   "name": "Mkvplex-Play-v5.7.1-arm64-v8a.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.7.1/Mkvplex-Play-v5.7.1-arm64-v8a.apk"
+   "name": "Mkvplex-Play-v5.7.2-arm64-v8a.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.7.2/Mkvplex-Play-v5.7.2-arm64-v8a.apk"
   },
   {
-   "name": "Mkvplex-TV-v5.7.1-universal.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.7.1/Mkvplex-TV-v5.7.1-universal.apk"
+   "name": "Mkvplex-TV-v5.7.2-universal.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.7.2/Mkvplex-TV-v5.7.2-universal.apk"
   }
  ]
 }
