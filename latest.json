@@ -1,23 +1,23 @@
 {
- "tag_name": "v5.8.5",
- "body": "- Server home: when the banner scrolls away, only a small round badge with the server's first letter stays at the top left. Tap it to go back to the top.\n\nPhone: CineXDR-Play-\u2026-arm64-v8a.apk \u00b7 TV: CineXDR-TV-\u2026-universal.apk\n",
- "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.8.5",
+ "tag_name": "v5.9.0",
+ "body": "- New: SDR to HDR (beta) in Settings > Video enhance. On a phone with an HDR screen, normal videos play in mpv as HDR: highlights get the screen's extra HDR brightness, like real HDR. An \"HDR brightness\" slider sets how far it goes. It starts with the next video and uses more battery.\n- mpv can now draw with Vulkan (used for SDR to HDR).\n\nPhone: CineXDR-Play-\u2026-arm64-v8a.apk \u00b7 TV: CineXDR-TV-\u2026-universal.apk\n",
+ "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.9.0",
  "assets": [
   {
-   "name": "CineXDR-Play-v5.8.5-arm64-v8a.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.8.5/CineXDR-Play-v5.8.5-arm64-v8a.apk"
+   "name": "CineXDR-Play-v5.9.0-arm64-v8a.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.9.0/CineXDR-Play-v5.9.0-arm64-v8a.apk"
   },
   {
-   "name": "CineXDR-TV-v5.8.5-universal.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.8.5/CineXDR-TV-v5.8.5-universal.apk"
+   "name": "CineXDR-TV-v5.9.0-universal.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.9.0/CineXDR-TV-v5.9.0-universal.apk"
   },
   {
-   "name": "Mkvplex-Play-v5.8.5-arm64-v8a.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.8.5/Mkvplex-Play-v5.8.5-arm64-v8a.apk"
+   "name": "Mkvplex-Play-v5.9.0-arm64-v8a.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.9.0/Mkvplex-Play-v5.9.0-arm64-v8a.apk"
   },
   {
-   "name": "Mkvplex-TV-v5.8.5-universal.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.8.5/Mkvplex-TV-v5.8.5-universal.apk"
+   "name": "Mkvplex-TV-v5.9.0-universal.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.9.0/Mkvplex-TV-v5.9.0-universal.apk"
   }
  ]
 }
