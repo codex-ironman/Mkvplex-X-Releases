@@ -1,39 +1,23 @@
 {
- "tag_name": "v5.9.5",
- "body": "- Jellyfin Poster look now looks like CineXDR+'s Stremio page: the Jellyfin name with its mark, round Search and Settings buttons, rows with View more, posters with their names under them, and a progress bar on Continue watching posters.\n- While the home loads, grey shapes show where the rows will be.\n\nPhone: CineXDR-Play-\u2026-arm64-v8a.apk \u00b7 TV: CineXDR-TV-\u2026-universal.apk\n",
- "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.9.5",
+ "tag_name": "v5.9.6",
+ "body": "- Jellyfin / Plex / WebDAV pages: the title bar floats over a soft black fade at the top, like CineXDR+. No hard band any more: the list scrolls away under the fade, behind the status bar too.\n- Home with the big banner: after scrolling, the Home and Search capsule sits on the same black fade.\n\nPhone: CineXDR-Play-\u2026-arm64-v8a.apk \u00b7 TV: CineXDR-TV-\u2026-universal.apk\n",
+ "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.9.6",
  "assets": [
   {
-   "name": "CineXDR-Play-v5.9.5-arm64-v8a.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.9.5/CineXDR-Play-v5.9.5-arm64-v8a.apk"
+   "name": "CineXDR-Play-v5.9.6-arm64-v8a.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.9.6/CineXDR-Play-v5.9.6-arm64-v8a.apk"
   },
   {
-   "name": "CineXDR-Play-v5.9.5-armeabi-v7a.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.9.5/CineXDR-Play-v5.9.5-armeabi-v7a.apk"
+   "name": "CineXDR-TV-v5.9.6-universal.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.9.6/CineXDR-TV-v5.9.6-universal.apk"
   },
   {
-   "name": "CineXDR-Play-v5.9.5-universal.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.9.5/CineXDR-Play-v5.9.5-universal.apk"
+   "name": "Mkvplex-Play-v5.9.6-arm64-v8a.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.9.6/Mkvplex-Play-v5.9.6-arm64-v8a.apk"
   },
   {
-   "name": "CineXDR-TV-v5.9.5-universal.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.9.5/CineXDR-TV-v5.9.5-universal.apk"
-  },
-  {
-   "name": "Mkvplex-Play-v5.9.5-arm64-v8a.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.9.5/Mkvplex-Play-v5.9.5-arm64-v8a.apk"
-  },
-  {
-   "name": "Mkvplex-Play-v5.9.5-armeabi-v7a.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.9.5/Mkvplex-Play-v5.9.5-armeabi-v7a.apk"
-  },
-  {
-   "name": "Mkvplex-Play-v5.9.5-universal.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.9.5/Mkvplex-Play-v5.9.5-universal.apk"
-  },
-  {
-   "name": "Mkvplex-TV-v5.9.5-universal.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.9.5/Mkvplex-TV-v5.9.5-universal.apk"
+   "name": "Mkvplex-TV-v5.9.6-universal.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.9.6/Mkvplex-TV-v5.9.6-universal.apk"
   }
  ]
 }
