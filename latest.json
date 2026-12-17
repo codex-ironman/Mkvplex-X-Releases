@@ -1,23 +1,23 @@
 {
- "tag_name": "v5.11.0",
- "body": "- New \"Dubbed\" button in the player (small buttons row). One tap for dubbed films:\n  - Clear dialogue: on 5.1 / 7.1 the voices channel leads the mix, music and effects step back.\n  - Even loudness: quiet talk comes up, loud scenes are held back.\n  - Cleaner picture: stronger debanding (no stripes in skies and dark scenes) and a light sharpen made for CineXDR.\n- The choice is remembered for the next video. Works with mpv; the picture part needs the GPU output.\n\nPhone: CineXDR-Play-\u2026-arm64-v8a.apk \u00b7 TV: CineXDR-TV-\u2026-universal.apk\n",
- "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.11.0",
+ "tag_name": "v5.11.1",
+ "body": "- Dubbed mode now also upscales: mpv's sharp EWA Lanczos scaler (with anti-ringing) instead of the plain bilinear one, plus a second clarity pass at screen size after the upscale. Turning Dubbed off puts the old scaler back.\n\nPhone: CineXDR-Play-\u2026-arm64-v8a.apk \u00b7 TV: CineXDR-TV-\u2026-universal.apk\n",
+ "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.11.1",
  "assets": [
   {
-   "name": "CineXDR-Play-v5.11.0-arm64-v8a.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.0/CineXDR-Play-v5.11.0-arm64-v8a.apk"
+   "name": "CineXDR-Play-v5.11.1-arm64-v8a.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.1/CineXDR-Play-v5.11.1-arm64-v8a.apk"
   },
   {
-   "name": "CineXDR-TV-v5.11.0-universal.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.0/CineXDR-TV-v5.11.0-universal.apk"
+   "name": "CineXDR-TV-v5.11.1-universal.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.1/CineXDR-TV-v5.11.1-universal.apk"
   },
   {
-   "name": "Mkvplex-Play-v5.11.0-arm64-v8a.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.0/Mkvplex-Play-v5.11.0-arm64-v8a.apk"
+   "name": "Mkvplex-Play-v5.11.1-arm64-v8a.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.1/Mkvplex-Play-v5.11.1-arm64-v8a.apk"
   },
   {
-   "name": "Mkvplex-TV-v5.11.0-universal.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.0/Mkvplex-TV-v5.11.0-universal.apk"
+   "name": "Mkvplex-TV-v5.11.1-universal.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.1/Mkvplex-TV-v5.11.1-universal.apk"
   }
  ]
 }
