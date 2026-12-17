@@ -1,23 +1,23 @@
 {
- "tag_name": "v5.11.1",
- "body": "- Dubbed mode now also upscales: mpv's sharp EWA Lanczos scaler (with anti-ringing) instead of the plain bilinear one, plus a second clarity pass at screen size after the upscale. Turning Dubbed off puts the old scaler back.\n\nPhone: CineXDR-Play-\u2026-arm64-v8a.apk \u00b7 TV: CineXDR-TV-\u2026-universal.apk\n",
- "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.11.1",
+ "tag_name": "v5.11.2",
+ "body": "- Links: \"HDRip\" is no longer taken for HDR (it is an ordinary SDR copy). The HDR tag and auto play by your Dolby Vision / HDR / SDR choice now pick the right links (Jellyfin, Emby, Plex).\n- Links that showed \"Working\" but failed with HTTP 502: Test link now asks the way the player does, mpv tries twice more on server errors (502/503/504), and the error says what happened.\n- The in-app relay tries the plain way when the fast way (cache / parallel chunks) fails before sending anything.\n- Jellyfin video background: stops while the version list covers it and lets go of the video decoder when the app is in the background or the player is open. Less battery, no log flood.\n- Dubbed mode: no more sound cut a second after a video starts; the sound is set up once per track. The leveller no longer delays sound after a seek. Turning Dubbed off now keeps Enhance / Upscale and the Deband button as they were.\n\nPhone: CineXDR-Play-\u2026-arm64-v8a.apk \u00b7 TV: CineXDR-TV-\u2026-universal.apk\n",
+ "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.11.2",
  "assets": [
   {
-   "name": "CineXDR-Play-v5.11.1-arm64-v8a.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.1/CineXDR-Play-v5.11.1-arm64-v8a.apk"
+   "name": "CineXDR-Play-v5.11.2-arm64-v8a.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.2/CineXDR-Play-v5.11.2-arm64-v8a.apk"
   },
   {
-   "name": "CineXDR-TV-v5.11.1-universal.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.1/CineXDR-TV-v5.11.1-universal.apk"
+   "name": "CineXDR-TV-v5.11.2-universal.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.2/CineXDR-TV-v5.11.2-universal.apk"
   },
   {
-   "name": "Mkvplex-Play-v5.11.1-arm64-v8a.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.1/Mkvplex-Play-v5.11.1-arm64-v8a.apk"
+   "name": "Mkvplex-Play-v5.11.2-arm64-v8a.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.2/Mkvplex-Play-v5.11.2-arm64-v8a.apk"
   },
   {
-   "name": "Mkvplex-TV-v5.11.1-universal.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.1/Mkvplex-TV-v5.11.1-universal.apk"
+   "name": "Mkvplex-TV-v5.11.2-universal.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.2/Mkvplex-TV-v5.11.2-universal.apk"
   }
  ]
 }
