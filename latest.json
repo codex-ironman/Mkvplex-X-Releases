@@ -1,23 +1,23 @@
 {
- "tag_name": "v5.11.4",
- "body": "- Faster link start: each read now begins with a small 512 KB piece instead of a full 4 MB one, so mpv gets its first bytes after one round trip. Opening a movie does several reads (header, index, start of the video), so this adds up.\n- A stuck connection no longer holds the start: if the first piece is slow to answer, it is asked for again on a second connection and the faster one wins.\n\nPhone: CineXDR-Play-\u2026-arm64-v8a.apk \u00b7 TV: CineXDR-TV-\u2026-universal.apk\n",
- "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.11.4",
+ "tag_name": "v5.11.5",
+ "body": "- DRM streams: Network Stream > \"Engine, headers & DRM\" has a DRM choice (Widevine, ClearKey, PlayReady) with a License URL, and ClearKey keys (kid:key) for streams without a license server. DRM streams play with ExoPlayer.\n- New Cookie and Origin fields next to User-Agent and Referer. They also go with the DRM license request.\n\nPhone: CineXDR-Play-\u2026-arm64-v8a.apk \u00b7 TV: CineXDR-TV-\u2026-universal.apk\n",
+ "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.11.5",
  "assets": [
   {
-   "name": "CineXDR-Play-v5.11.4-arm64-v8a.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.4/CineXDR-Play-v5.11.4-arm64-v8a.apk"
+   "name": "CineXDR-Play-v5.11.5-arm64-v8a.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.5/CineXDR-Play-v5.11.5-arm64-v8a.apk"
   },
   {
-   "name": "CineXDR-TV-v5.11.4-universal.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.4/CineXDR-TV-v5.11.4-universal.apk"
+   "name": "CineXDR-TV-v5.11.5-universal.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.5/CineXDR-TV-v5.11.5-universal.apk"
   },
   {
-   "name": "Mkvplex-Play-v5.11.4-arm64-v8a.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.4/Mkvplex-Play-v5.11.4-arm64-v8a.apk"
+   "name": "Mkvplex-Play-v5.11.5-arm64-v8a.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.5/Mkvplex-Play-v5.11.5-arm64-v8a.apk"
   },
   {
-   "name": "Mkvplex-TV-v5.11.4-universal.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.4/Mkvplex-TV-v5.11.4-universal.apk"
+   "name": "Mkvplex-TV-v5.11.5-universal.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.5/Mkvplex-TV-v5.11.5-universal.apk"
   }
  ]
 }
