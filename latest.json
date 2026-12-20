@@ -1,23 +1,23 @@
 {
- "tag_name": "v5.11.14",
- "body": "- New Stream home with four shortcuts and four website pins. Long press a pin to edit or remove it. Tap Play with an empty field to play a copied link.\n- Floating browser controls for Back, Forward, Home and Tabs. Use Pin to Stream in the browser menu.\n\nPhone: CineXDR-Play-\u2026-arm64-v8a.apk \u00b7 TV: CineXDR-TV-\u2026-universal.apk\n",
- "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.11.14",
+ "tag_name": "v5.11.15",
+ "body": "- Browser: the page now runs down to the bottom of the screen and scrolls under the floating Back, Forward, Home and Tabs bar. No more black strip below it.\n\nPhone: CineXDR-Play-\u2026-arm64-v8a.apk \u00b7 TV: CineXDR-TV-\u2026-universal.apk\n",
+ "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.11.15",
  "assets": [
   {
-   "name": "CineXDR-Play-v5.11.14-arm64-v8a.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.14/CineXDR-Play-v5.11.14-arm64-v8a.apk"
+   "name": "CineXDR-Play-v5.11.15-arm64-v8a.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.15/CineXDR-Play-v5.11.15-arm64-v8a.apk"
   },
   {
-   "name": "CineXDR-TV-v5.11.14-universal.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.14/CineXDR-TV-v5.11.14-universal.apk"
+   "name": "CineXDR-TV-v5.11.15-universal.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.15/CineXDR-TV-v5.11.15-universal.apk"
   },
   {
-   "name": "Mkvplex-Play-v5.11.14-arm64-v8a.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.14/Mkvplex-Play-v5.11.14-arm64-v8a.apk"
+   "name": "Mkvplex-Play-v5.11.15-arm64-v8a.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.15/Mkvplex-Play-v5.11.15-arm64-v8a.apk"
   },
   {
-   "name": "Mkvplex-TV-v5.11.14-universal.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.14/Mkvplex-TV-v5.11.14-universal.apk"
+   "name": "Mkvplex-TV-v5.11.15-universal.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.15/Mkvplex-TV-v5.11.15-universal.apk"
   }
  ]
 }
