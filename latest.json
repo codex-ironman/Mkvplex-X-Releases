@@ -1,39 +1,39 @@
 {
- "tag_name": "v5.11.11",
- "body": "- Live TV reads DASH and HLS manifest hints, standard same-origin Widevine license URLs and supported EXTHTTP headers in M3U playlists.\n- More specific messages for DRM and manifest failures. Protected channels use ExoPlayer.\n- Native mpv shutdown now runs off the main thread to reduce freezes during player changes.\n\nPhone: CineXDR-Play-\u2026-arm64-v8a.apk \u00b7 TV: CineXDR-TV-\u2026-universal.apk\n",
- "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.11.11",
+ "tag_name": "v5.11.12",
+ "body": "- Live TV starts at the stream's recommended live position. Movie resume and explicit seeks keep their previous behaviour.\n- If playback falls outside the available live window, fullscreen and preview players automatically reconnect up to twice per minute.\n\nPhone: CineXDR-Play-\u2026-arm64-v8a.apk \u00b7 TV: CineXDR-TV-\u2026-universal.apk\n",
+ "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.11.12",
  "assets": [
   {
-   "name": "CineXDR-Play-v5.11.11-arm64-v8a.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.11/CineXDR-Play-v5.11.11-arm64-v8a.apk"
+   "name": "CineXDR-Play-v5.11.12-arm64-v8a.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.12/CineXDR-Play-v5.11.12-arm64-v8a.apk"
   },
   {
-   "name": "CineXDR-Play-v5.11.11-armeabi-v7a.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.11/CineXDR-Play-v5.11.11-armeabi-v7a.apk"
+   "name": "CineXDR-Play-v5.11.12-armeabi-v7a.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.12/CineXDR-Play-v5.11.12-armeabi-v7a.apk"
   },
   {
-   "name": "CineXDR-Play-v5.11.11-universal.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.11/CineXDR-Play-v5.11.11-universal.apk"
+   "name": "CineXDR-Play-v5.11.12-universal.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.12/CineXDR-Play-v5.11.12-universal.apk"
   },
   {
-   "name": "CineXDR-TV-v5.11.11-universal.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.11/CineXDR-TV-v5.11.11-universal.apk"
+   "name": "CineXDR-TV-v5.11.12-universal.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.12/CineXDR-TV-v5.11.12-universal.apk"
   },
   {
-   "name": "Mkvplex-Play-v5.11.11-arm64-v8a.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.11/Mkvplex-Play-v5.11.11-arm64-v8a.apk"
+   "name": "Mkvplex-Play-v5.11.12-arm64-v8a.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.12/Mkvplex-Play-v5.11.12-arm64-v8a.apk"
   },
   {
-   "name": "Mkvplex-Play-v5.11.11-armeabi-v7a.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.11/Mkvplex-Play-v5.11.11-armeabi-v7a.apk"
+   "name": "Mkvplex-Play-v5.11.12-armeabi-v7a.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.12/Mkvplex-Play-v5.11.12-armeabi-v7a.apk"
   },
   {
-   "name": "Mkvplex-Play-v5.11.11-universal.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.11/Mkvplex-Play-v5.11.11-universal.apk"
+   "name": "Mkvplex-Play-v5.11.12-universal.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.12/Mkvplex-Play-v5.11.12-universal.apk"
   },
   {
-   "name": "Mkvplex-TV-v5.11.11-universal.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.11/Mkvplex-TV-v5.11.11-universal.apk"
+   "name": "Mkvplex-TV-v5.11.12-universal.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.12/Mkvplex-TV-v5.11.12-universal.apk"
   }
  ]
 }
