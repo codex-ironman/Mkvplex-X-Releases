@@ -1,23 +1,39 @@
 {
- "tag_name": "v5.11.15",
- "body": "- Browser: the page now runs down to the bottom of the screen and scrolls under the floating Back, Forward, Home and Tabs bar. No more black strip below it.\n\nPhone: CineXDR-Play-\u2026-arm64-v8a.apk \u00b7 TV: CineXDR-TV-\u2026-universal.apk\n",
- "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.11.15",
+ "tag_name": "v5.11.16",
+ "body": "- Live TV starts without automatically restarting the video renderer for Smart Enhance. Manual enhancement on a channel leaves movie preferences unchanged.\n- Faster initial buffering in the inline player. See stream errors and retry, reconnect or return to the live edge from the player.\n\nPhone: CineXDR-Play-\u2026-arm64-v8a.apk \u00b7 TV: CineXDR-TV-\u2026-universal.apk\n",
+ "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.11.16",
  "assets": [
   {
-   "name": "CineXDR-Play-v5.11.15-arm64-v8a.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.15/CineXDR-Play-v5.11.15-arm64-v8a.apk"
+   "name": "CineXDR-Play-v5.11.16-arm64-v8a.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.16/CineXDR-Play-v5.11.16-arm64-v8a.apk"
   },
   {
-   "name": "CineXDR-TV-v5.11.15-universal.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.15/CineXDR-TV-v5.11.15-universal.apk"
+   "name": "CineXDR-Play-v5.11.16-armeabi-v7a.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.16/CineXDR-Play-v5.11.16-armeabi-v7a.apk"
   },
   {
-   "name": "Mkvplex-Play-v5.11.15-arm64-v8a.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.15/Mkvplex-Play-v5.11.15-arm64-v8a.apk"
+   "name": "CineXDR-Play-v5.11.16-universal.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.16/CineXDR-Play-v5.11.16-universal.apk"
   },
   {
-   "name": "Mkvplex-TV-v5.11.15-universal.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.15/Mkvplex-TV-v5.11.15-universal.apk"
+   "name": "CineXDR-TV-v5.11.16-universal.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.16/CineXDR-TV-v5.11.16-universal.apk"
+  },
+  {
+   "name": "Mkvplex-Play-v5.11.16-arm64-v8a.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.16/Mkvplex-Play-v5.11.16-arm64-v8a.apk"
+  },
+  {
+   "name": "Mkvplex-Play-v5.11.16-armeabi-v7a.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.16/Mkvplex-Play-v5.11.16-armeabi-v7a.apk"
+  },
+  {
+   "name": "Mkvplex-Play-v5.11.16-universal.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.16/Mkvplex-Play-v5.11.16-universal.apk"
+  },
+  {
+   "name": "Mkvplex-TV-v5.11.16-universal.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.16/Mkvplex-TV-v5.11.16-universal.apk"
   }
  ]
 }
