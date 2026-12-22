@@ -1,0 +1,110 @@
+name: Build and release CineXDR
+
+# Builds the private source on GitHub's own runner. Standard runners are free for public repositories.
+# Needs one secret here, SOURCE_TOKEN: a fine-grained token with only "Contents: Read-only" on codex-ironman/Mkvplex-X.
+# Started by hand only. Never add a pull_request trigger: this repository is public and the source is not.
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: "Branch or commit of the source to build"
+        default: main
+      publish:
+        description: "Publish the release (off: only check that it builds)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build
+  cancel-in-progress: false
+
+env:
+  SOURCE: codex-ironman/Mkvplex-X
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Check the source token
+        env:
+          SOURCE_TOKEN: ${{ secrets.SOURCE_TOKEN }}
+        run: |
+          if [ -z "$SOURCE_TOKEN" ]; then echo "::error::Secret SOURCE_TOKEN is missing"; exit 1; fi
+
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ env.SOURCE }}
+          ref: ${{ inputs.ref }}
+          token: ${{ secrets.SOURCE_TOKEN }}
+          persist-credentials: false
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      # Only downloaded public libraries are cached. Never cache build output here: this repository is public.
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.gradle/caches/modules-2
+            ~/.gradle/wrapper
+          key: deps-${{ hashFiles('gradle/libs.versions.toml', 'gradle/wrapper/gradle-wrapper.properties') }}
+          restore-keys: deps-
+
+      - name: Build
+        env:
+          GH_TOKEN: ${{ secrets.SOURCE_TOKEN }}
+        run: |
+          set -euo pipefail
+          mkdir -p app/libs out
+          gh release download libmpv-lgpl-vk-v1.1.0 --repo "$SOURCE" -p libmpv-lgpl.aar -D app/libs --clobber
+          test -s app/libs/libmpv-lgpl.aar
+          unset GH_TOKEN
+          # This log is public: keep Gradle's output in a file and show only the lines that name an error.
+          run() {
+            echo "Building $1"
+            if ! ./gradlew --parallel "$@" > "$RUNNER_TEMP/gradle.log" 2>&1; then
+              grep -E "^e: |What went wrong|^> |error:" "$RUNNER_TEMP/gradle.log" | cut -c1-300 | head -30 || true
+              exit 1
+            fi
+          }
+          run assemblePlayRelease -PmkvQuick=true
+          cp app/build/outputs/apk/play/release/CineXDR-Play-*-arm64-v8a.apk out/
+          run assembleTvRelease
+          cp app/build/outputs/apk/tv/release/CineXDR-TV-*-universal.apk out/
+          ls -la out
+
+      - name: Publish
+        if: inputs.publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          tag=$(ls out/CineXDR-TV-v*-universal.apk | sed -E 's#.*CineXDR-TV-(v[^-]+)-universal\.apk#\1#')
+          # Apps from before the rename (5.5.x and older) look for Mkvplex-* files: give them copies.
+          for f in out/CineXDR-*.apk; do cp "$f" "out/Mkvplex-${f#out/CineXDR-}"; done
+          awk -v v="## ${tag#v}" '$0==v{f=1;next} /^## /{if(f)exit} f' app/src/main/assets/whats-new.md | sed '/^$/d' > notes.md
+          [ -s notes.md ] || echo "- CineXDR ${tag#v}" > notes.md
+          printf '\nPhone: CineXDR-Play-…-arm64-v8a.apk · TV: CineXDR-TV-…-universal.apk\n' >> notes.md
+          if gh release view "$tag" -R "$REPO" >/dev/null 2>&1; then
+            gh release upload "$tag" out/*.apk -R "$REPO" --clobber
+            gh release edit "$tag" -R "$REPO" --notes-file notes.md
+          else
+            gh release create "$tag" out/*.apk -R "$REPO" --latest --title "CineXDR ${tag#v}" --notes-file notes.md
+          fi
+          # latest.json: what the apps read to check for updates.
+          python3 - "$tag" "$REPO" notes.md out/*.apk > latest.json <<'PY'
+          import json, os, sys
+          tag, repo, notes = sys.argv[1], sys.argv[2], open(sys.argv[3]).read()
+          assets = [{"name": os.path.basename(p), "browser_download_url": f"https://github.com/{repo}/releases/download/{tag}/{os.path.basename(p)}"} for p in sys.argv[4:]]
+          print(json.dumps({"tag_name": tag, "body": notes, "html_url": f"https://github.com/{repo}/releases/tag/{tag}", "assets": assets}, indent=1))
+          PY
+          sha=$(gh api "repos/$REPO/contents/latest.json" --jq .sha 2>/dev/null || true)
+          gh api -X PUT "repos/$REPO/contents/latest.json" -f message="latest.json: $tag" \
+            -f content="$(base64 -w0 latest.json)" ${sha:+-f sha="$sha"} > /dev/null
