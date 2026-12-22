@@ -69,7 +69,7 @@ jobs:
           run() {
             echo "Building $1"
             if ! ./gradlew --parallel "$@" > "$RUNNER_TEMP/gradle.log" 2>&1; then
-              grep -E "^e: |What went wrong|^> |error:" "$RUNNER_TEMP/gradle.log" | cut -c1-300 | head -30 || true
+              grep -E "^e: |What went wrong|^> [^T]|error:" "$RUNNER_TEMP/gradle.log" | cut -c1-300 | head -30 || true
               exit 1
             fi
           }
