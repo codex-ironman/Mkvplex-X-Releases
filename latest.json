@@ -1,27 +1,27 @@
 {
- "tag_name": "v5.11.21",
- "body": "- New: an eye button next to Lock. The player starts with only the main buttons; tap the eye for all of them, tap again to hide them. Your choice is remembered, in every layout.\n- New: a cleaner update screen with the full list of changes. Updates are never forced.\n- Fixed: no sound in mpv while Dubbed mode was on.\n- New: the Dubbed mode switch is back, in the player's Audio panel. It also lifts voices in ExoPlayer now.\n- Fixed: a black picture in mpv, mostly after the small window. The app notices it and brings the picture back by itself.\n- Better: player messages are small, two or three words, and gone sooner.\n- Fixed: debanding set to CPU could stop the video. It is now simply on or off.\n\nPhone: CineXDR-Play-\u2026-arm64-v8a.apk \u00b7 TV: CineXDR-TV-\u2026-universal.apk\n",
- "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.11.21",
+ "tag_name": "v5.12.0",
+ "body": "- New: this phone is a remote for CineXDR on your PC (1.8 or newer): play, pause, seek, volume, audio, subtitles and full screen. It opens by itself when the PC plays a video on the same Wi-Fi, or from Stream > Remote.\n- New: FTP and FTPS, SFTP (SSH) and DLNA servers.\n- New: search goes through every folder of SMB, FTP, SFTP and DLNA servers, and shows matches as it finds them.\n- New: sort and filter in servers: name, newest, biggest, year, rating; videos, music, folders, not watched, 4K, 1080p and HDR.\n- Fixed: saving the address of a shared folder (SMB) broke it.\n- Better: the Servers page groups media servers and network folders.\n\nPhone: CineXDR-Play-\u2026-arm64-v8a.apk \u00b7 TV: CineXDR-TV-\u2026-universal.apk\n",
+ "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.12.0",
  "assets": [
   {
-   "name": "CineXDR-Play-v5.11.21-arm64-v8a.apk",
-   "size": 24166135,
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.21/CineXDR-Play-v5.11.21-arm64-v8a.apk"
+   "name": "CineXDR-Play-v5.12.0-arm64-v8a.apk",
+   "size": 24454510,
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.12.0/CineXDR-Play-v5.12.0-arm64-v8a.apk"
   },
   {
-   "name": "CineXDR-TV-v5.11.21-universal.apk",
-   "size": 38535663,
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.21/CineXDR-TV-v5.11.21-universal.apk"
+   "name": "CineXDR-TV-v5.12.0-universal.apk",
+   "size": 38804086,
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.12.0/CineXDR-TV-v5.12.0-universal.apk"
   },
   {
-   "name": "Mkvplex-Play-v5.11.21-arm64-v8a.apk",
-   "size": 24166135,
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.21/Mkvplex-Play-v5.11.21-arm64-v8a.apk"
+   "name": "Mkvplex-Play-v5.12.0-arm64-v8a.apk",
+   "size": 24454510,
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.12.0/Mkvplex-Play-v5.12.0-arm64-v8a.apk"
   },
   {
-   "name": "Mkvplex-TV-v5.11.21-universal.apk",
-   "size": 38535663,
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.21/Mkvplex-TV-v5.11.21-universal.apk"
+   "name": "Mkvplex-TV-v5.12.0-universal.apk",
+   "size": 38804086,
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.12.0/Mkvplex-TV-v5.12.0-universal.apk"
   }
  ]
 }
