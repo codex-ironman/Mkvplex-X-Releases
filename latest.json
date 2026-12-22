@@ -1,23 +1,27 @@
 {
- "tag_name": "v5.11.20",
- "body": "- Four new player layouts in Settings > Player > Player layout: Clean, Center Play, Dock and Side Rail, each with its own portrait look. Your current layout stays until you choose another.\n- In the new layouts, Cast stays on screen, and VR, decoder, screenshot and video settings are under \u2022\u2022\u2022. Hold \u2728 for video settings.\n- The decoder button now shows what is really decoding the video (HW or SW).\n\nPhone: CineXDR-Play-\u2026-arm64-v8a.apk \u00b7 TV: CineXDR-TV-\u2026-universal.apk\n",
- "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.11.20",
+ "tag_name": "v5.11.21",
+ "body": "- New: an eye button next to Lock. The player starts with only the main buttons; tap the eye for all of them, tap again to hide them. Your choice is remembered, in every layout.\n- New: a cleaner update screen with the full list of changes. Updates are never forced.\n- Fixed: no sound in mpv while Dubbed mode was on.\n- New: the Dubbed mode switch is back, in the player's Audio panel. It also lifts voices in ExoPlayer now.\n- Fixed: a black picture in mpv, mostly after the small window. The app notices it and brings the picture back by itself.\n- Better: player messages are small, two or three words, and gone sooner.\n- Fixed: debanding set to CPU could stop the video. It is now simply on or off.\n\nPhone: CineXDR-Play-\u2026-arm64-v8a.apk \u00b7 TV: CineXDR-TV-\u2026-universal.apk\n",
+ "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.11.21",
  "assets": [
   {
-   "name": "CineXDR-Play-v5.11.20-arm64-v8a.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.20/CineXDR-Play-v5.11.20-arm64-v8a.apk"
+   "name": "CineXDR-Play-v5.11.21-arm64-v8a.apk",
+   "size": 24166135,
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.21/CineXDR-Play-v5.11.21-arm64-v8a.apk"
   },
   {
-   "name": "CineXDR-TV-v5.11.20-universal.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.20/CineXDR-TV-v5.11.20-universal.apk"
+   "name": "CineXDR-TV-v5.11.21-universal.apk",
+   "size": 38535663,
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.21/CineXDR-TV-v5.11.21-universal.apk"
   },
   {
-   "name": "Mkvplex-Play-v5.11.20-arm64-v8a.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.20/Mkvplex-Play-v5.11.20-arm64-v8a.apk"
+   "name": "Mkvplex-Play-v5.11.21-arm64-v8a.apk",
+   "size": 24166135,
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.21/Mkvplex-Play-v5.11.21-arm64-v8a.apk"
   },
   {
-   "name": "Mkvplex-TV-v5.11.20-universal.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.20/Mkvplex-TV-v5.11.20-universal.apk"
+   "name": "Mkvplex-TV-v5.11.21-universal.apk",
+   "size": 38535663,
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.21/Mkvplex-TV-v5.11.21-universal.apk"
   }
  ]
 }
