@@ -79,6 +79,23 @@ jobs:
           cp app/build/outputs/apk/tv/release/CineXDR-TV-*-universal.apk out/
           ls -la out
 
+      - name: Same signing key as the released app
+        # A different key would make phones refuse the update.
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          signer=$(ls "$ANDROID_HOME"/build-tools/*/apksigner | sort -V | tail -1)
+          cert() { "$signer" verify --print-certs "$1" | grep -m1 -oE "SHA-256 digest: [0-9a-f]+" | awk '{print $3}'; }
+          gh release download -R "$GITHUB_REPOSITORY" -p 'CineXDR-*' -D "$RUNNER_TEMP/old"
+          for kind in Play TV; do
+            old=$(cert "$(ls "$RUNNER_TEMP"/old/CineXDR-$kind-*.apk | head -1)")
+            new=$(cert "$(ls out/CineXDR-$kind-*.apk | head -1)")
+            echo "$kind released: $old"
+            echo "$kind new:      $new"
+            if [ -z "$new" ] || [ "$old" != "$new" ]; then echo "::error::$kind is signed with a different key"; exit 1; fi
+          done
+
       - name: Publish
         if: inputs.publish
         env:
