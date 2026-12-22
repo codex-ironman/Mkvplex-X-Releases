@@ -1,23 +1,23 @@
 {
- "tag_name": "v5.11.19",
- "body": "- New Videos home: big Continue watching cards with a clear progress bar, and folders shown as pictures from their own videos. All colors follow your theme.\n- Folders, All videos and New buttons: see every video or only the new ones in one tap.\n- The Layout button switches back to the folder list. A folder's path is under its menu, in Info. Pull down to refresh.\n- Pictures follow Settings > Library > Home screen thumbnails. If you turned it off, folders show a tinted tile.\n\nPhone: CineXDR-Play-\u2026-arm64-v8a.apk \u00b7 TV: CineXDR-TV-\u2026-universal.apk\n",
- "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.11.19",
+ "tag_name": "v5.11.20",
+ "body": "- Four new player layouts in Settings > Player > Player layout: Clean, Center Play, Dock and Side Rail, each with its own portrait look. Your current layout stays until you choose another.\n- In the new layouts, Cast stays on screen, and VR, decoder, screenshot and video settings are under \u2022\u2022\u2022. Hold \u2728 for video settings.\n- The decoder button now shows what is really decoding the video (HW or SW).\n\nPhone: CineXDR-Play-\u2026-arm64-v8a.apk \u00b7 TV: CineXDR-TV-\u2026-universal.apk\n",
+ "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.11.20",
  "assets": [
   {
-   "name": "CineXDR-Play-v5.11.19-arm64-v8a.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.19/CineXDR-Play-v5.11.19-arm64-v8a.apk"
+   "name": "CineXDR-Play-v5.11.20-arm64-v8a.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.20/CineXDR-Play-v5.11.20-arm64-v8a.apk"
   },
   {
-   "name": "CineXDR-TV-v5.11.19-universal.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.19/CineXDR-TV-v5.11.19-universal.apk"
+   "name": "CineXDR-TV-v5.11.20-universal.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.20/CineXDR-TV-v5.11.20-universal.apk"
   },
   {
-   "name": "Mkvplex-Play-v5.11.19-arm64-v8a.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.19/Mkvplex-Play-v5.11.19-arm64-v8a.apk"
+   "name": "Mkvplex-Play-v5.11.20-arm64-v8a.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.20/Mkvplex-Play-v5.11.20-arm64-v8a.apk"
   },
   {
-   "name": "Mkvplex-TV-v5.11.19-universal.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.19/Mkvplex-TV-v5.11.19-universal.apk"
+   "name": "Mkvplex-TV-v5.11.20-universal.apk",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.11.20/Mkvplex-TV-v5.11.20-universal.apk"
   }
  ]
 }
