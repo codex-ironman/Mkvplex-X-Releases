@@ -1,31 +1,31 @@
 {
- "tag_name": "v5.14.8",
- "body": "- New: a video that opens in your website's own player goes to the whole screen by itself. Back leaves the video; the three dots at the edge have Leave full screen.\n- New: swipe up or down over a website's video: left side for brightness, right side for volume.\n- Fixed: the app's menu stayed over some website players while a video was playing.\n\nPhone: CineXDR-Play-\u2026-arm64-v8a.apk \u00b7 TV: CineXDR-TV-\u2026-universal.apk\n",
- "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.14.8",
+ "tag_name": "v5.14.9",
+ "body": "- New: a tidier Stream page. Player and DRM are in clear bars, and User-Agent, Referer, Origin and Cookie are under Advanced.\n- New: ClearKey for your own streams has a Key box, and a License URL if there is one. A mistake is shown before you press Play, and the key stays hidden until you tap the eye.\n- Better: Auto plays links with ExoPlayer first and changes to mpv when that can't play them.\n- Better: the small play button no longer shows over your website. Its list is in the three dots at the edge: Videos on this page.\n- Fixed: with the phone sideways, \"Videos on this page\" was cut off and its play button hidden.\n- Fixed: a big empty gap on the Stream page after a link was pasted.\n\nPhone: CineXDR-Play-\u2026-arm64-v8a.apk \u00b7 TV: CineXDR-TV-\u2026-universal.apk\n",
+ "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.14.9",
  "assets": [
   {
-   "name": "CineXDR-Play-v5.14.8-arm64-v8a.apk",
-   "size": 24517738,
-   "digest": "sha256:52ec84c7ba1bcd0fb97614426f60e78de413543d663577f0eab739ec7a6405f3",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.14.8/CineXDR-Play-v5.14.8-arm64-v8a.apk"
+   "name": "CineXDR-Play-v5.14.9-arm64-v8a.apk",
+   "size": 24522326,
+   "digest": "sha256:1f7efac7eae168aebdf5471c43d72ff8fd1978161f2ad8fe52e341e83271455e",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.14.9/CineXDR-Play-v5.14.9-arm64-v8a.apk"
   },
   {
-   "name": "CineXDR-TV-v5.14.8-universal.apk",
-   "size": 38867494,
-   "digest": "sha256:112c45fa1dd37f49739b7e98a3d97df0868193abb6b8d0d057bae44127f49d0a",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.14.8/CineXDR-TV-v5.14.8-universal.apk"
+   "name": "CineXDR-TV-v5.14.9-universal.apk",
+   "size": 38870286,
+   "digest": "sha256:282828a9e5a912b599b496ea964ad0632fb0ad0324097925ca08be3cdda82c02",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.14.9/CineXDR-TV-v5.14.9-universal.apk"
   },
   {
-   "name": "Mkvplex-Play-v5.14.8-arm64-v8a.apk",
-   "size": 24517738,
-   "digest": "sha256:52ec84c7ba1bcd0fb97614426f60e78de413543d663577f0eab739ec7a6405f3",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.14.8/Mkvplex-Play-v5.14.8-arm64-v8a.apk"
+   "name": "Mkvplex-Play-v5.14.9-arm64-v8a.apk",
+   "size": 24522326,
+   "digest": "sha256:1f7efac7eae168aebdf5471c43d72ff8fd1978161f2ad8fe52e341e83271455e",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.14.9/Mkvplex-Play-v5.14.9-arm64-v8a.apk"
   },
   {
-   "name": "Mkvplex-TV-v5.14.8-universal.apk",
-   "size": 38867494,
-   "digest": "sha256:112c45fa1dd37f49739b7e98a3d97df0868193abb6b8d0d057bae44127f49d0a",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.14.8/Mkvplex-TV-v5.14.8-universal.apk"
+   "name": "Mkvplex-TV-v5.14.9-universal.apk",
+   "size": 38870286,
+   "digest": "sha256:282828a9e5a912b599b496ea964ad0632fb0ad0324097925ca08be3cdda82c02",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.14.9/Mkvplex-TV-v5.14.9-universal.apk"
   }
  ]
 }
