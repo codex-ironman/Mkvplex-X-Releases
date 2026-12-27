@@ -1,39 +1,27 @@
 {
- "tag_name": "v5.14.4",
- "body": "- CineXDR 5.14.4\n\nPhone: CineXDR-Play-\u2026-arm64-v8a.apk \u00b7 TV: CineXDR-TV-\u2026-universal.apk\n",
- "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.14.4",
+ "tag_name": "v5.14.5",
+ "body": "- New: on a website without its own menu bar at the bottom, the app's menu stays there. Touch the screen, then the three dots at the right edge: Hide app menu or Show app menu. It is remembered, and it steps aside for a video.\n- Better: Continue watching has no cross on the picture any more. Press and hold a video, then Delete from Continue watching. The video file stays.\n\nPhone: CineXDR-Play-\u2026-arm64-v8a.apk \u00b7 TV: CineXDR-TV-\u2026-universal.apk\n",
+ "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.14.5",
  "assets": [
   {
-   "name": "CineXDR-Play-v5.14.4-arm64-v8a.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.14.4/CineXDR-Play-v5.14.4-arm64-v8a.apk"
+   "name": "CineXDR-Play-v5.14.5-arm64-v8a.apk",
+   "size": 24504642,
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.14.5/CineXDR-Play-v5.14.5-arm64-v8a.apk"
   },
   {
-   "name": "CineXDR-Play-v5.14.4-armeabi-v7a.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.14.4/CineXDR-Play-v5.14.4-armeabi-v7a.apk"
+   "name": "CineXDR-TV-v5.14.5-universal.apk",
+   "size": 38854078,
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.14.5/CineXDR-TV-v5.14.5-universal.apk"
   },
   {
-   "name": "CineXDR-Play-v5.14.4-universal.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.14.4/CineXDR-Play-v5.14.4-universal.apk"
+   "name": "Mkvplex-Play-v5.14.5-arm64-v8a.apk",
+   "size": 24504642,
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.14.5/Mkvplex-Play-v5.14.5-arm64-v8a.apk"
   },
   {
-   "name": "CineXDR-TV-v5.14.4-universal.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.14.4/CineXDR-TV-v5.14.4-universal.apk"
-  },
-  {
-   "name": "Mkvplex-Play-v5.14.4-arm64-v8a.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.14.4/Mkvplex-Play-v5.14.4-arm64-v8a.apk"
-  },
-  {
-   "name": "Mkvplex-Play-v5.14.4-armeabi-v7a.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.14.4/Mkvplex-Play-v5.14.4-armeabi-v7a.apk"
-  },
-  {
-   "name": "Mkvplex-Play-v5.14.4-universal.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.14.4/Mkvplex-Play-v5.14.4-universal.apk"
-  },
-  {
-   "name": "Mkvplex-TV-v5.14.4-universal.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.14.4/Mkvplex-TV-v5.14.4-universal.apk"
+   "name": "Mkvplex-TV-v5.14.5-universal.apk",
+   "size": 38854078,
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.14.5/Mkvplex-TV-v5.14.5-universal.apk"
   }
  ]
 }
