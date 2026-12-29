@@ -1,6 +1,6 @@
 {
  "tag_name": "v5.15.0",
- "body": "- New: on a Remux server with fast links, each add-on's links show as soon as it answers, instead of after the slowest one.\n- New: \"Pick a version\" has a section for each add-on (Torrentio, Comet and so on), and a bar to show only one of them.\n\nPhone: CineXDR-Play-\u2026-arm64-v8a.apk \u00b7 TV: CineXDR-TV-\u2026-universal.apk\n",
+ "body": "- New: on servers that support it, each add-on's links show as soon as it answers, instead of after the slowest one.\n- New: \"Pick a version\" has a section for each add-on, on servers that support it, and a bar to show only one of them.\n\nPhone: CineXDR-Play-\u2026-arm64-v8a.apk \u00b7 TV: CineXDR-TV-\u2026-universal.apk\n",
  "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.15.0",
  "assets": [
   {
