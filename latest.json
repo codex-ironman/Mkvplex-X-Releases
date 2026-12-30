@@ -1,23 +1,37 @@
 {
- "tag_name": "v5.15.0",
- "body": "- New: on servers that support it, each add-on's links show as soon as it answers, instead of after the slowest one.\n- New: \"Pick a version\" has a section for each add-on, on servers that support it, and a bar to show only one of them.\n\nPhone: CineXDR-Play-\u2026-arm64-v8a.apk \u00b7 TV: CineXDR-TV-\u2026-universal.apk\n",
- "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.15.0",
+ "tag_name": "v5.16.1",
+ "body": "- New: Settings > Browser engine. The Firefox engine can be added as an extra part, with Firefox add-ons, for the browser and for your websites in Servers. The normal app stays small and keeps using WebView.\n- New: in the Firefox browser, gestures on YouTube videos: pinch to zoom up to the whole screen, move the zoomed picture, swipe sideways to seek, pull down to leave full screen.\n- New: theme \"CineXDR Red\", the colours of CineXDR Player on the PC. It is the default now. A theme you picked yourself stays (Settings > Appearance).\n- New: \"Switch server\" lets you choose what opens when the app starts: the \u2605 default server or the one used last. The open server is easier to see.\n- Better: Settings are sorted into clearer groups.\n- Better: the app keeps fewer posters on the phone (100 MB at most), and removes an update's file after installing it.\n- Fixed: the browser's ad blocker no longer loads its list while it is off, no longer blocks yandex.ru itself, and no longer uses a half-loaded list.\n\nPhone: CineXDR-Play-\u2026-arm64-v8a.apk \u00b7 TV: CineXDR-TV-\u2026-universal.apk\nWith the Firefox engine (optional, much bigger): CineXDR-Firefox-\u2026-arm64-v8a.apk\n",
+ "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.16.1",
  "assets": [
   {
-   "name": "CineXDR-Play-v5.15.0-arm64-v8a.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.15.0/CineXDR-Play-v5.15.0-arm64-v8a.apk"
+   "name": "CineXDR-Firefox-v5.16.1-arm64-v8a.apk",
+   "size": 119122401,
+   "digest": "sha256:0a00de6866f309d9e8811fe8ce28653c5b4faebb3be34860cfb2afc2b694f63d",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.16.1/CineXDR-Firefox-v5.16.1-arm64-v8a.apk"
   },
   {
-   "name": "CineXDR-TV-v5.15.0-universal.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.15.0/CineXDR-TV-v5.15.0-universal.apk"
+   "name": "CineXDR-Play-v5.16.1-arm64-v8a.apk",
+   "size": 24532490,
+   "digest": "sha256:880ea3362b12b1fb3906280e393a6355815c5923128ba3c405bb75cf121b75b4",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.16.1/CineXDR-Play-v5.16.1-arm64-v8a.apk"
   },
   {
-   "name": "Mkvplex-Play-v5.15.0-arm64-v8a.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.15.0/Mkvplex-Play-v5.15.0-arm64-v8a.apk"
+   "name": "CineXDR-TV-v5.16.1-universal.apk",
+   "size": 38883110,
+   "digest": "sha256:f66c2ee2963de22f5526bc37d66bb160faf3c13342b762dd70c5cd9c46fddc17",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.16.1/CineXDR-TV-v5.16.1-universal.apk"
   },
   {
-   "name": "Mkvplex-TV-v5.15.0-universal.apk",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.15.0/Mkvplex-TV-v5.15.0-universal.apk"
+   "name": "Mkvplex-Play-v5.16.1-arm64-v8a.apk",
+   "size": 24532490,
+   "digest": "sha256:880ea3362b12b1fb3906280e393a6355815c5923128ba3c405bb75cf121b75b4",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.16.1/Mkvplex-Play-v5.16.1-arm64-v8a.apk"
+  },
+  {
+   "name": "Mkvplex-TV-v5.16.1-universal.apk",
+   "size": 38883110,
+   "digest": "sha256:f66c2ee2963de22f5526bc37d66bb160faf3c13342b762dd70c5cd9c46fddc17",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.16.1/Mkvplex-TV-v5.16.1-universal.apk"
   }
  ]
 }
