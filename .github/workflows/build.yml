@@ -26,7 +26,7 @@ env:
 
 jobs:
   build:
-    if: ${{ !inputs.publish && github.ref == 'refs/heads/test/fixes-5168' && inputs.ref == '70d8a93194d9023d9a830e72a2ecdf608508e715' }}
+    if: ${{ !inputs.publish && github.ref == 'refs/heads/test/fixes-5168' && inputs.ref == 'bced502e6533b5b74f48d0831c75e887d19533dc' }}
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -75,7 +75,7 @@ jobs:
             fi
           }
           run testPlayDebugUnitTest assemblePlayRelease -PmkvQuick=true
-          cp app/build/outputs/apk/play/release/CineXDR-Play-v5.17.1-arm64-v8a.apk out/
+          cp app/build/outputs/apk/play/release/CineXDR-Play-v5.17.2-arm64-v8a.apk out/
 
       - name: Check signature and save unpublished test draft
         env:
@@ -85,11 +85,11 @@ jobs:
           signer=$(ls "$ANDROID_HOME"/build-tools/*/apksigner | sort -V | tail -1)
           cert() { "$signer" verify --print-certs "$1" | awk '/certificate SHA-256 digest: [0-9a-f]+$/ && !seen {print $NF; seen=1}'; }
           gh release download -R "$GITHUB_REPOSITORY" -p 'CineXDR-Play-*-arm64-v8a.apk' -D "$RUNNER_TEMP/old"
-          apk=out/CineXDR-Play-v5.17.1-arm64-v8a.apk
+          apk=out/CineXDR-Play-v5.17.2-arm64-v8a.apk
           old=$(cert "$RUNNER_TEMP"/old/CineXDR-Play-*-arm64-v8a.apk)
           new=$(cert "$apk")
           echo "Released certificate: $old"
           echo "Test certificate: $new"
           test "$new" = 689149506e04cb0c8ba32b6fe25c8c7bdeb1f36bd24b5a9ca6caeae1a4b9ec21 && test "$old" = "$new" || { echo "::error::Signing certificate mismatch"; exit 1; }
           sha256sum "$apk"
-          gh release create "test-$GITHUB_RUN_ID" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --draft --prerelease --title "CineXDR 5.17.1 test" --notes "For testing only. Keep as a draft." "$apk"
+          gh release create "test-$GITHUB_RUN_ID" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --draft --prerelease --title "CineXDR 5.17.2 test" --notes "For testing only. Keep as a draft." "$apk"
