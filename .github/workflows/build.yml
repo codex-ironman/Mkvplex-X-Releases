@@ -8,7 +8,7 @@ on:
     inputs:
       ref:
         description: "Branch or commit of the source to build"
-        default: main
+        required: true
       publish:
         description: "Publish the release (off: only check that it builds)"
         type: boolean
@@ -18,7 +18,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: build
+  group: gecko-test-draft
   cancel-in-progress: false
 
 env:
@@ -26,6 +26,7 @@ env:
 
 jobs:
   build:
+    if: ${{ !inputs.publish && github.ref == 'refs/heads/test/gecko-5165-sites' && inputs.ref == '38b45b4050ba5aadc9a22c1e42609b372741277a' }}
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -73,63 +74,20 @@ jobs:
               exit 1
             fi
           }
-          run assemblePlayRelease -PmkvQuick=true
-          cp app/build/outputs/apk/play/release/CineXDR-Play-*-arm64-v8a.apk out/
-          # The same app with the Firefox engine inside: an extra part people can add in Settings > Browser engine.
-          if [ -d app/src/firefox ]; then
-            run assemblePlayRelease -PmkvQuick=true -PmkvFirefox=true
-            cp app/build/outputs/apk/play/release/CineXDR-Firefox-*-arm64-v8a.apk out/
-          fi
-          run assembleTvRelease
-          cp app/build/outputs/apk/tv/release/CineXDR-TV-*-universal.apk out/
-          ls -la out
+          run testPlayDebugUnitTest assemblePlayRelease -PmkvQuick=true -PmkvFirefox=true
+          cp app/build/outputs/apk/play/release/CineXDR-Gecko-v5.16.5-arm64-v8a.apk out/
 
-      - name: Same signing key as the released app
-        # A different key would make phones refuse the update.
+      - name: Check signature and save unpublished test draft
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           signer=$(ls "$ANDROID_HOME"/build-tools/*/apksigner | sort -V | tail -1)
-          cert() { "$signer" verify --print-certs "$1" | grep -m1 -oE "SHA-256 digest: [0-9a-f]+" | awk '{print $3}'; }
-          gh release download -R "$GITHUB_REPOSITORY" -p 'CineXDR-*' -D "$RUNNER_TEMP/old"
-          for kind in Play Firefox TV; do
-            ls out/CineXDR-$kind-*.apk > /dev/null 2>&1 || { [ $kind = Firefox ] && continue; exit 1; }
-            # The Firefox app installs over the normal one, so it needs that app's key.
-            was=$kind; if [ $kind = Firefox ]; then was=Play; fi
-            old=$(cert "$(ls "$RUNNER_TEMP"/old/CineXDR-$was-*.apk | head -1)")
-            new=$(cert "$(ls out/CineXDR-$kind-*.apk | head -1)")
-            echo "$kind released: $old"
-            echo "$kind new:      $new"
-            if [ -z "$new" ] || [ "$old" != "$new" ]; then echo "::error::$kind is signed with a different key"; exit 1; fi
-          done
-
-      - name: Publish
-        if: inputs.publish
-        env:
-          GH_TOKEN: ${{ github.token }}
-          REPO: ${{ github.repository }}
-        run: |
-          set -euo pipefail
-          tag=$(ls out/CineXDR-TV-v*-universal.apk | sed -E 's#.*CineXDR-TV-(v[^-]+)-universal\.apk#\1#')
-          # Apps from before the rename (5.5.x and older) look for Mkvplex-* files: give them copies.
-          for f in out/CineXDR-Play-*.apk out/CineXDR-TV-*.apk; do cp "$f" "out/Mkvplex-${f#out/CineXDR-}"; done
-          awk -v v="## ${tag#v}" '$0==v{f=1;next} /^## /{if(f)exit} f' app/src/main/assets/whats-new.md | sed '/^$/d' > notes.md
-          [ -s notes.md ] || echo "- CineXDR ${tag#v}" > notes.md
-          printf '\nPhone: CineXDR-Play-…-arm64-v8a.apk · TV: CineXDR-TV-…-universal.apk\nWith the Firefox engine (optional, much bigger): CineXDR-Firefox-…-arm64-v8a.apk\n' >> notes.md
-          if gh release view "$tag" -R "$REPO" >/dev/null 2>&1; then
-            gh release upload "$tag" out/*.apk -R "$REPO" --clobber
-            gh release edit "$tag" -R "$REPO" --notes-file notes.md
-          else
-            gh release create "$tag" out/*.apk -R "$REPO" --latest --title "CineXDR ${tag#v}" --notes-file notes.md
-          fi
-          # latest.json: what the apps read to check for updates.
-          python3 - "$tag" "$REPO" notes.md out/*.apk > latest.json <<'PY'
-          import hashlib, json, os, sys
-          tag, repo, notes = sys.argv[1], sys.argv[2], open(sys.argv[3]).read()
-          assets = [{"name": os.path.basename(p), "size": os.path.getsize(p), "digest": "sha256:" + hashlib.sha256(open(p, "rb").read()).hexdigest(), "browser_download_url": f"https://github.com/{repo}/releases/download/{tag}/{os.path.basename(p)}"} for p in sys.argv[4:]]
-          print(json.dumps({"tag_name": tag, "body": notes, "html_url": f"https://github.com/{repo}/releases/tag/{tag}", "assets": assets}, indent=1))
-          PY
-          sha=$(gh api "repos/$REPO/contents/latest.json" --jq .sha 2>/dev/null || true)
-          gh api -X PUT "repos/$REPO/contents/latest.json" -f message="latest.json: $tag" \
-            -f content="$(base64 -w0 latest.json)" ${sha:+-f sha="$sha"} > /dev/null
+          cert() { "$signer" verify --print-certs "$1" | awk -F': ' '/^Signer #1 certificate SHA-256 digest:/ {print $2}'; }
+          gh release download -R "$GITHUB_REPOSITORY" -p 'CineXDR-Play-*-arm64-v8a.apk' -D "$RUNNER_TEMP/old"
+          apk=out/CineXDR-Gecko-v5.16.5-arm64-v8a.apk
+          old=$(cert "$RUNNER_TEMP"/old/CineXDR-Play-*-arm64-v8a.apk)
+          new=$(cert "$apk")
+          test -n "$new" && test "$old" = "$new" || { echo "::error::Signing certificate mismatch"; exit 1; }
+          sha256sum "$apk"
+          gh release create "gecko-test-$GITHUB_RUN_ID" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --draft --prerelease --title "CineXDR 5.16.5 Gecko test" --notes "For testing only. Keep as a draft." "$apk"
