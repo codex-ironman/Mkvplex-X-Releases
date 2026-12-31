@@ -26,7 +26,7 @@ env:
 
 jobs:
   build:
-    if: ${{ !inputs.publish && github.ref == 'refs/heads/test/site-switch-5167' && inputs.ref == 'f80699d3e6355b90bf6d0cc030de552bf792737f' }}
+    if: ${{ !inputs.publish && github.ref == 'refs/heads/test/site-switch-5167' && inputs.ref == '5427a43dc384a0531d2279da44272246a1c4ecbc' }}
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
