@@ -29,8 +29,10 @@ grep -E '^#define (FFMPEG_CONFIGURATION|FFMPEG_LICENSE)' "$module/jni/ffmpeg/con
 grep -q 'FFMPEG_LICENSE "LGPL version 2.1 or later"' "$module/jni/ffmpeg/config.h"
 if grep -qE -- '--enable-(gpl|nonfree)' "$module/jni/ffmpeg/config.h"; then echo "Not an LGPL build"; exit 1; fi
 
+ndk_version=$(sed -n 's/^Pkg.Revision *= *//p' "$NDK_HOME/source.properties")
 cat >> "$work/media/libraries/decoder_ffmpeg/build.gradle.kts" <<K
 android {
+  ndkVersion = "$ndk_version"
   ndkPath = "$NDK_HOME"
   defaultConfig { ndk { abiFilters += listOf("arm64-v8a", "armeabi-v7a") } }
 }
