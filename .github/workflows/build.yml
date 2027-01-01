@@ -114,9 +114,12 @@ jobs:
           tag=$(ls out/CineXDR-TV-v*-universal.apk | sed -E 's#.*CineXDR-TV-(v[^-]+)-universal\.apk#\1#')
           # Apps from before the rename (5.5.x and older) look for Mkvplex-* files: give them copies.
           for f in out/CineXDR-Play-*.apk out/CineXDR-TV-*.apk; do cp "$f" "out/Mkvplex-${f#out/CineXDR-}"; done
-          awk -v v="## ${tag#v}" '$0==v{f=1;next} /^## /{if(f)exit} f' app/src/main/assets/whats-new.md | sed '/^$/d' > notes.md
+          # Everything since the last public version: the ones in between were only test builds.
+          last=$(gh release view -R "$REPO" --json tagName --jq .tagName || true)
+          if [ "$last" = "$tag" ]; then last=; fi
+          awk -v v="## ${tag#v}" -v p="## ${last#v}" '$0==v{f=1;next} /^## /{if(f && (p=="## " || $0==p))exit; next} f' app/src/main/assets/whats-new.md | sed '/^$/d' > notes.md
           [ -s notes.md ] || echo "- CineXDR ${tag#v}" > notes.md
-          printf '\nPhone: CineXDR-Play-…-arm64-v8a.apk · TV: CineXDR-TV-…-universal.apk\nWith the Firefox engine (optional, much bigger): CineXDR-Firefox-…-arm64-v8a.apk\n' >> notes.md
+          printf '\nPhone: CineXDR-Play-…-arm64-v8a.apk · TV: CineXDR-TV-…-universal.apk\n' >> notes.md
           if gh release view "$tag" -R "$REPO" >/dev/null 2>&1; then
             gh release upload "$tag" out/*.apk -R "$REPO" --clobber
             gh release edit "$tag" -R "$REPO" --notes-file notes.md
@@ -128,6 +131,9 @@ jobs:
           import hashlib, json, os, sys
           tag, repo, notes = sys.argv[1], sys.argv[2], open(sys.argv[3]).read()
           assets = [{"name": os.path.basename(p), "size": os.path.getsize(p), "digest": "sha256:" + hashlib.sha256(open(p, "rb").read()).hexdigest(), "browser_download_url": f"https://github.com/{repo}/releases/download/{tag}/{os.path.basename(p)}"} for p in sys.argv[4:]]
+          # Apps with the second browser engine (5.16.x) look for these names: they get the normal phone app.
+          for a in [a for a in assets if a["name"].startswith("CineXDR-Play-")]:
+              assets += [dict(a, name=a["name"].replace("-Play-", f"-{k}-")) for k in ("Firefox", "Gecko")]
           print(json.dumps({"tag_name": tag, "body": notes, "html_url": f"https://github.com/{repo}/releases/tag/{tag}", "assets": assets}, indent=1))
           PY
           sha=$(gh api "repos/$REPO/contents/latest.json" --jq .sha 2>/dev/null || true)
