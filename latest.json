@@ -1,37 +1,43 @@
 {
- "tag_name": "v5.16.3",
- "body": "- New: tabs in the Firefox browser. Links that open a new window get a tab, and a link held down can be opened in one.\n- New: a Downloads page in the Firefox browser: progress, cancel, try again, play or open. Downloads go on while the phone does something else.\n- New: in the Firefox browser, tapping a video or music download asks whether to play it or download it.\n- New: the browser's menu can hide the buttons at the bottom (\"Bottom buttons\"). The choice is remembered.\n- Better: both browser engines have the same address bar, buttons and menu, and follow your theme and Liquid Glass at once.\n- Fixed: some sites didn't open. Addresses such as 192.168.1.5:8096 are no longer searched for, old sites without https are tried over http, links to other apps (UPI, WhatsApp, Play Store) open them, and a page that can't load says why.\n- Fixed: a server at home with its own certificate can be opened in the Firefox browser, after a warning.\n- Fixed: on Android 8 and 9, deleting a video could close the app.\n- Fixed: some .m3u8 links from other apps didn't offer CineXDR as a player.\n\nPhone: CineXDR-Play-\u2026-arm64-v8a.apk \u00b7 TV: CineXDR-TV-\u2026-universal.apk\nWith the Firefox engine (optional, much bigger): CineXDR-Firefox-\u2026-arm64-v8a.apk\n",
- "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.16.3",
+ "tag_name": "v5.17.4",
+ "body": "- Fixed: after jumping in a large film, or switching SDR to HDR, mpv could lag for the rest of the film. It now waits for a second of film before it goes on, and if the picture still falls behind the sound it puts them together again by itself.\n- Fixed: Enhance stayed off on HDR and Dolby Vision videos when the mpv video output was set to gpu-next.\n- Changed: the part that plays AC3, DTS and TrueHD sound in ExoPlayer comes from Google's own source now, in its newest version.\n- New: Settings > About shows the full licence of every open-source part. Tap a name to read it.\n- New: mpv notices when the phone or tablet gets hot or falls behind, and makes the picture effects lighter one by one. They come back by themselves once it has cooled down and runs smoothly. Your settings stay as they are.\n- New: a slow network is told apart from a slow phone. Effects are not lowered for it; a short \"Slow network\" shows instead.\n- New: debanding can run on the CPU or the GPU, or stay off (Settings > mpv \u00b7 Advanced, and the Video panel in the player).\n- Better: Upscale HQ and Anime no longer do needless work on videos that are already sharp, such as 4K.\n- Fixed: Enhance works again on HDR and Dolby Vision videos in mpv. It had been off for them since 5.1.0.\n- Fixed: Enhance could stop working after turning SDR to HDR off during a video.\n- Better: when a phone or tablet can't keep up, mpv makes the heaviest picture effect lighter (Upscale, Dubbed picture, then Enhance), and no longer because of a single jump.\n- Better: phones and tablets with 6 GB of memory or more load further ahead in mpv, which helps large 4K films.\n- Changed: all titles in Settings use the same letters.\n- Removed: the second browser engine that 5.16 offered. The browser and your websites use WebView, which is lighter on the phone. The space it used is freed.\n- Changed: Videos is the first tab and what the app opens with. An order you chose yourself in Settings stays.\n- Better: the mpv player zooms as smoothly as ExoPlayer while two fingers move.\n- Better: zooming in the player with two fingers follows them. It no longer sticks at 100% and then jumps, the spot between the fingers stays in place, two fingers move the zoomed picture, and it rests where the black bars are gone.\n- Fixed: a video went on after Back in the player, behind Music and the other tabs. It does that only with Settings > Keep playing in background now, and stops when a song starts.\n- Fixed: in the browser, a video went on after changing to another tab.\n\nPhone: CineXDR-Play-\u2026-arm64-v8a.apk \u00b7 TV: CineXDR-TV-\u2026-universal.apk\n",
+ "html_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/tag/v5.17.4",
  "assets": [
   {
-   "name": "CineXDR-Firefox-v5.16.3-arm64-v8a.apk",
-   "size": 119146193,
-   "digest": "sha256:b87bb3d6c0744a3213abaf2ba3df70754553f7d911e17652b4a5618d3a3107be",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.16.3/CineXDR-Firefox-v5.16.3-arm64-v8a.apk"
+   "name": "CineXDR-Play-v5.17.4-arm64-v8a.apk",
+   "size": 24646604,
+   "digest": "sha256:9a7c99a6465524d8de3ef27f93860fd4484cc4efad500c35d52ebab4017780d1",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.17.4/CineXDR-Play-v5.17.4-arm64-v8a.apk"
   },
   {
-   "name": "CineXDR-Play-v5.16.3-arm64-v8a.apk",
-   "size": 24539154,
-   "digest": "sha256:6020f7896b88e42795337896f057dc1597a10ea149ced4e82be4b8d9ce89e311",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.16.3/CineXDR-Play-v5.16.3-arm64-v8a.apk"
+   "name": "CineXDR-TV-v5.17.4-universal.apk",
+   "size": 39003400,
+   "digest": "sha256:32cd02f05528cec83db835f81ec1f12c132d8d50f870858ca9b6c25a59c0f269",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.17.4/CineXDR-TV-v5.17.4-universal.apk"
   },
   {
-   "name": "CineXDR-TV-v5.16.3-universal.apk",
-   "size": 38884106,
-   "digest": "sha256:1f5819ff7f5dec524d88ce6208eed7256255367dfca8fd6391d5258b3d43199e",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.16.3/CineXDR-TV-v5.16.3-universal.apk"
+   "name": "Mkvplex-Play-v5.17.4-arm64-v8a.apk",
+   "size": 24646604,
+   "digest": "sha256:9a7c99a6465524d8de3ef27f93860fd4484cc4efad500c35d52ebab4017780d1",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.17.4/Mkvplex-Play-v5.17.4-arm64-v8a.apk"
   },
   {
-   "name": "Mkvplex-Play-v5.16.3-arm64-v8a.apk",
-   "size": 24539154,
-   "digest": "sha256:6020f7896b88e42795337896f057dc1597a10ea149ced4e82be4b8d9ce89e311",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.16.3/Mkvplex-Play-v5.16.3-arm64-v8a.apk"
+   "name": "Mkvplex-TV-v5.17.4-universal.apk",
+   "size": 39003400,
+   "digest": "sha256:32cd02f05528cec83db835f81ec1f12c132d8d50f870858ca9b6c25a59c0f269",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.17.4/Mkvplex-TV-v5.17.4-universal.apk"
   },
   {
-   "name": "Mkvplex-TV-v5.16.3-universal.apk",
-   "size": 38884106,
-   "digest": "sha256:1f5819ff7f5dec524d88ce6208eed7256255367dfca8fd6391d5258b3d43199e",
-   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.16.3/Mkvplex-TV-v5.16.3-universal.apk"
+   "name": "CineXDR-Firefox-v5.17.4-arm64-v8a.apk",
+   "size": 24646604,
+   "digest": "sha256:9a7c99a6465524d8de3ef27f93860fd4484cc4efad500c35d52ebab4017780d1",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.17.4/CineXDR-Play-v5.17.4-arm64-v8a.apk"
+  },
+  {
+   "name": "CineXDR-Gecko-v5.17.4-arm64-v8a.apk",
+   "size": 24646604,
+   "digest": "sha256:9a7c99a6465524d8de3ef27f93860fd4484cc4efad500c35d52ebab4017780d1",
+   "browser_download_url": "https://github.com/codex-ironman/Mkvplex-X-Releases/releases/download/v5.17.4/CineXDR-Play-v5.17.4-arm64-v8a.apk"
   }
  ]
 }
