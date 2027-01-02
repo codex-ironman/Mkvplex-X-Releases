@@ -26,7 +26,7 @@ env:
 
 jobs:
   build:
-    if: ${{ !inputs.publish && github.ref == 'refs/heads/test/fixes-5168' && inputs.ref == '1e5841d21cd0b73ca173afaf08f693b9efdfa5cd' }}
+    if: ${{ !inputs.publish && github.ref == 'refs/heads/test/fixes-5168' && inputs.ref == 'd1fdef1e069e9734f3d2c90d83086553bd849420' }}
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -74,7 +74,7 @@ jobs:
               exit 1
             fi
           }
-          run testPlayDebugUnitTest assemblePlayRelease -PmkvQuick=true
+          run testPlayDebugUnitTest assemblePlayRelease -PmkvQuick=true -PmkvTest=true
           cp app/build/outputs/apk/play/release/CineXDR-Play-v5.18.3-arm64-v8a.apk out/
           # The Play Store bundle, unsigned: its upload key is not here.
           run bundlePlayRelease -PmkvStore=true
