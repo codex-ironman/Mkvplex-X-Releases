@@ -26,7 +26,7 @@ env:
 
 jobs:
   build:
-    if: ${{ !inputs.publish && github.ref == 'refs/heads/test/fixes-5168' && inputs.ref == '8ae234f8054933899c41e203e71395643c24d59a' }}
+    if: ${{ !inputs.publish && github.ref == 'refs/heads/test/fixes-5168' && inputs.ref == '74999a6cfd353d34ee01538af2a8959c3d616be9' }}
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
